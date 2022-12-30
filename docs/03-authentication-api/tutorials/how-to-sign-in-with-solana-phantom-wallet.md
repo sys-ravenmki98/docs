@@ -1,8 +1,9 @@
 ---
 title: "How to Authenticate Users with Phantom Wallet"
-slug: "how-to-sign-in-with-solana-phantom-wallet"
-description: "This tutorial covers how to create full-stack Web3 authentication for the Phantom wallet, using the popular NextJS framework."
+slug: "../how-to-sign-in-with-solana-phantom-wallet"
 ---
+
+This tutorial covers how to create full-stack Web3 authentication for the Phantom wallet, using the popular NextJS framework.
 
 ![](https://files.readme.io/d15a406-phantom_.gif)
 
@@ -32,31 +33,15 @@ You can find the repository with the final code here: [GitHub](https://github.co
 
 1. Install `@moralisweb3/next` (if not installed), `next-auth` and `@web3uikit/core` dependencies:
 
-```text npm
+```bash npm2yarn
 npm install @moralisweb3/next next-auth @web3uikit/core
 ```
-```text yarn
-yarn add @moralisweb3/next next-auth @web3uikit/core
-```
-```text pnpm
-pnpm add @moralisweb3/next next-auth @web3uikit/core
-```
-
-
 
 2. To process data like the signature of a Solana Web3 wallet (e.g., Phantom), we need the `bs58` package to encode and decode data from the wallet. Let's install the `bs58` package:
 
-```text npm
+```bash npm2yarn
 npm install bs58 
 ```
-```text yarn
-yarn add bs58 
-```
-```text pnpm
-pnpm add bs58 
-```
-
-
 
 3. Add new environment variables in your `.env.local` file in the app root:
 
@@ -71,8 +56,6 @@ MORALIS_API_KEY=xxxx
 NEXTAUTH_URL=http://localhost:3000
 NEXTAUTH_SECRET=7197b3e8dbee5ea6274cab37245eec212
 ```
-
-
 
 > ❗️ 
 > 
@@ -508,68 +491,21 @@ export default function Home({ userSession }) {
 
 ```
 
-
-
 ## Testing with Phantom Wallet
 
 Visit [`http://localhost:3000`](http://localhost:3000`) to test the authentication.
 
 1. Click on the `Select Wallet` button to select and connect to wallet:
 
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/0f54601-image.png",
-        null,
-        ""
-      ],
-      "sizing": "400px"
-    }
-  ]
-}
-[/block]
-
-
+![](https://files.readme.io/0f54601-image.png)
 
 2. Connect to the Solana wallet extension
 
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/a7e2b4f-image.png",
-        null,
-        ""
-      ],
-      "sizing": "400px"
-    }
-  ]
-}
-[/block]
-
-
+![](https://files.readme.io/a7e2b4f-image.png)
 
 3. Sign the message:
 
-[block:image]
-{
-  "images": [
-    {
-      "image": [
-        "https://files.readme.io/08970f7-image.png",
-        null,
-        ""
-      ],
-      "sizing": "400px"
-    }
-  ]
-}
-[/block]
-
-
+![](https://files.readme.io/08970f7-image.png)
 
 4. After successful authentication, you will be redirected to the `/user` page:
 
