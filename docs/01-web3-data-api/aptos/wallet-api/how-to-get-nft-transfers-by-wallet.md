@@ -1,6 +1,6 @@
 ---
 title: "How to get NFT transfers by wallet(s)"
-slug: "../how-to-get-get-wallets-nft-transfers"
+slug: "../how-to-get-wallets-nft-transfers"
 description: "Learn how to get NFT transfers by wallet(s) using Moralis Wallet API."
 sidebar_label: "Get NFT Transfers By Wallet(s)"
 ---
