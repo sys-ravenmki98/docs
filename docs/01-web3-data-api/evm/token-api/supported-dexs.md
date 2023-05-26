@@ -24,5 +24,5 @@ We have integrated the supported DEXs on two endpoints:
 
 | Name                                                                                          | Endpoint                |
 | :-------------------------------------------------------------------------------------------- | :---------------------- |
-| [Get Get Multiple ERC20 token prices](/web3-data-api/evm/reference/get-multiple-token-prices) | `/erc20/prices`         |
+| [Get Multiple ERC20 token prices](/web3-data-api/evm/reference/get-multiple-token-prices) | `/erc20/prices`         |
 | [Get ERC20 token price](/web3-data-api/evm/reference/get-token-price)                         | `/erc20/:address/price` |
