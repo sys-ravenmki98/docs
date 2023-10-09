@@ -12,6 +12,8 @@ if (!IntercomApiKey) throw "Add INTERCOM_API_KEY in .env";
 const INTERCOM_API_VERSION = "2.10";
 const AUTHORIZATION_HEADER = `Bearer ${IntercomApiKey}`;
 
+const IGNORE_PARENT_IDS = [12941, 12951, 12946, 5662, 120120];
+
 async function fetchAllData(url) {
   let results = [];
   while (url) {
@@ -33,7 +35,18 @@ async function fetchAllData(url) {
 }
 
 async function fetchArticles() {
-  return fetchAllData(`https://api.eu.intercom.io/articles`);
+  const allArticles = await fetchAllData(`https://api.eu.intercom.io/articles`);
+
+  const filteredArticles = allArticles.filter(
+    (article) =>
+      !IGNORE_PARENT_IDS.includes(article.parent_id) ||
+      !(
+        article.parent_ids &&
+        article.parent_ids.some((id) => IGNORE_PARENT_IDS.includes(id))
+      )
+  );
+
+  return filteredArticles;
 }
 
 async function cleanArticleData(data) {
