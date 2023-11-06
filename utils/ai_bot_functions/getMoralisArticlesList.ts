@@ -14,7 +14,7 @@ export const getArticlesList = () => {
 export const getArticlesListSchema = {
   name: "get_moralis_articles_list",
   description:
-    "Fetches a list of moralis articles with their titles and IDs. Can be used for a quick reference on what articles are available.",
+    "Fetches a list of moralis articles with their titles and IDs. Can be used for a quick reference on what articles are available. Helpful in answering about Moralis, moralis account, billing related questions.",
   parameters: { type: "object", properties: {} },
   returns: {
     type: "array",
