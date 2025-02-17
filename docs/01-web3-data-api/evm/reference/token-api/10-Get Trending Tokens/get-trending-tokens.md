@@ -14,4 +14,4 @@ import { MainnetBadge } from "@site/src/components/MainnetBadge/MainnetBadge.js"
 
 # Get trending tokens <MainnetBadge /> <PremiumEndpointBadge />
 
-<ApiReference {...config.discovery.getTrendingTokens} />
+<ApiReference {...config.token.getTrendingTokens} />
