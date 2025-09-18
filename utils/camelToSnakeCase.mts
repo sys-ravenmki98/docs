@@ -7,4 +7,4 @@ const camelToSnakeCase = (str) => {
     .replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
 };
 
-module.exports = camelToSnakeCase;
+export default camelToSnakeCase;
